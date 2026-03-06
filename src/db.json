@@ -1,9 +1,19 @@
 {
   "todos": [
     {
-      "title": "adsf",
-      "description": "afsd",
+      "title": "Buy Groceries",
+      "description": "Purchase vegetables, fruits, milk, and bread from the supermarket for the week.",
+      "id": 1
+    },
+    {
+      "title": "Finish Project Report",
+      "description": "Complete the remaining sections of the project report and submit it before the deadline.",
       "id": 2
+    },
+    {
+      "title": "Update Resume",
+      "description": "Add recent work experience and update the skills section.",
+      "id": 3
     }
   ]
 }
